@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+
+.env
+
+uploads/
+
+venv/
+
+.idea/
+.vscode/
+
+*.db
